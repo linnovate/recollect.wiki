@@ -6,11 +6,11 @@ Recollect provides the next capabilities implemented through the next subsystems
 ## Installation
 Recollect is a cloud native application meaning it's built to be installed on public and private clouds - specifcially through docker-compose or helm on kubernetes.
 ### Docker Compose
-Install docker-compose
-run docker-compose up -d 
+# Install docker-compose
+# run docker-compose up -d 
 ### Helm
-Install helm
-run helm install recollect
+# Install helm
+# run helm install recollect
 
 ## Recollect Subsystems
 - Collect   
