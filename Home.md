@@ -1,7 +1,16 @@
-## Recollect Overview
+## Overview
 Recollect is built to provide a generic solution to an organization's needs regarding its data.  
 Recollect provides the next capabilities implemented through the next subsystems...
 ![architecture](https://www.evernote.com/shard/s4/sh/90635de3-4926-40ad-a421-1d180ab627dd/1cb030333948697b/res/14a75542-9fa2-45b3-83f4-aa50783a538f/skitch.png?resizeSmall&width=832)
+
+## Installation
+Recollect is a cloud native application meaning it's built to be installed on public and private clouds - specifcially through docker-compose or helm on kubernetes.
+### Docker Compose
+Install docker-compose
+run docker-compose up -d 
+### Helm
+Install helm
+run helm install recollect
 
 ## Recollect Subsystems
 - Collect   
