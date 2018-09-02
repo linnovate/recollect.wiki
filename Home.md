@@ -1,14 +1,20 @@
 ## Recollect Overview
-Recollect is built to provide a generic application to collect organizational data and to control how the data is aggregated and routed through the organization.
-It is built by three subsystems to collect, analyze and route.
-## Recollect sub-systems
-- rules
+Recollect is built to provide a generic solution to an organization's needs regarding its data.  
+Recollect provides the next capabilities implemented through the next subsystems...
+
+- Collect
+*Services*
+    * api
+    * rabbitMQ
+    * Elasticsearch
+    
+- Route
     * rules-ui (reroute)
     * rules-api
     * MongoDB
-- api
-    * rabbitMQ
-    * ElasticSearch
+- Know
+    * dashboard
+    * Kibana
 
 ## Recollect Design
 - [Rule Builder](https://www.figma.com/proto/KsfJlSu7dkuu0WYjM9Z6TqEs/dan-hotel?node-id=121%3A14984&scaling=scale-down-width)
