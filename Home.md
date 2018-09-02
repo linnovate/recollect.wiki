@@ -1,6 +1,7 @@
 ## Recollect Overview
 Recollect is built to provide a generic solution to an organization's needs regarding its data.  
 Recollect provides the next capabilities implemented through the next subsystems...
+![architecture](https://www.evernote.com/l/AASQY13jSSZAraQhHRgKtifdHLAwMzlIaXs)
 
 - Collect   
 *Services*
