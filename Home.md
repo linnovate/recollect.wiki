@@ -1,6 +1,7 @@
 ## Overview
 Recollect is built to provide a generic solution to an organization's needs regarding its data.  
 Recollect provides the next capabilities implemented through the next subsystems...
+Recollect is part of the reopen ecosystem and is optimized to route messages in to [root](http://github.com/linnovate/root) - the opensource operational platform.
 ![architecture](https://www.evernote.com/shard/s4/sh/90635de3-4926-40ad-a421-1d180ab627dd/1cb030333948697b/res/14a75542-9fa2-45b3-83f4-aa50783a538f/skitch.png?resizeSmall&width=832)
 
 ## Installation
