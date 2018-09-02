@@ -1,5 +1,6 @@
 ## Recollect Overview
-
+Recollect is built to provide a generic application to collect organizational data and to control how the data is aggregated and routed through the organization.
+It is built by three subsystems to collect, analyze and route.
 ## Recollect sub-systems
 - rules
     * rules-ui (reroute)
